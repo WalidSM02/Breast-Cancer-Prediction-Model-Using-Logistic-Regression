@@ -21,13 +21,13 @@ High-dimensional biological and medical datasets often suffer from the curse of 
 
 ### Variance Captured by Components
 The bar chart below illustrates the percentage of information captured by each principal component:
-* **PC1 (Principal Component 1):** Captures **44.3%** of the total variance[cite: 29].
-* **PC2 (Principal Component 2):** Captures **19.0%** of the total variance[cite: 29].
+* **PC1 (Principal Component 1):** Captures **44.3%** of the total variance.
+* **PC2 (Principal Component 2):** Captures **19.0%** of the total variance.
 
 > ![Variance Ratio Output](variance%20output.png)
 
 ### PCA Feature Projection (30 to 2 Dimensions)
-The scatter plot below visualizes the separation between Benign (blue circles) and Malignant (red crosses) tumor samples projected onto the 2D principal component space[cite: 27]:
+The scatter plot below visualizes the separation between Benign (blue circles) and Malignant (red crosses) tumor samples projected onto the 2D principal component space:
 
 > ![PCA Scatter Plot](graph%20from%2030%20to%202.png)
 
@@ -38,8 +38,8 @@ The scatter plot below visualizes the separation between Benign (blue circles) a
 In addition to standard library estimators, a custom mathematical logistic regression model was implemented from scratch. The model successfully optimized weights and bias to classify diagnostic records.
 
 > ![Mathematical Model Accuracy & Weights](math_model_acc.png)
-* **Model Accuracy:** 100.000% on the evaluated subset[cite: 28].
-* **Optimized Weights and Bias:** Computed via custom gradient descent / mathematical formulation[cite: 28].
+* **Model Accuracy:** 100.000% on the evaluated subset.
+* **Optimized Weights and Bias:** Computed via custom gradient descent / mathematical formulation.
 
 ---
 
@@ -54,9 +54,9 @@ In addition to standard library estimators, a custom mathematical logistic regre
 ├── PCA for 30-2 .png                     # PCA transformation script/asset
 ├── breast_cancer.zip                     # Compressed dataset archive
 ├── fluctuate_accuracy.mp4                # Training accuracy fluctuation recording
-├── graph from 30 to 2.png                # PCA 2D projection scatter plot visualization[cite: 27]
+├── graph from 30 to 2.png                # PCA 2D projection scatter plot visualization
 ├── heatmap_contribute of featureas.png   # Feature contribution heatmap visualization
 ├── loop_accuracy.png                     # Training loop accuracy curve
 ├── loop_model.png                        # Training loop model progression visual
-├── math_model_acc.png                    # Custom math model output and weights visualization[cite: 28]
+├── math_model_acc.png                    # Custom math model output and weights visualization
 └── result.xlsx                           # Prediction results export spreadsheet
